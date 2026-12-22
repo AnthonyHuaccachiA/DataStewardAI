@@ -2,7 +2,7 @@
 
 Asistente de gobierno de datos para un Lakehouse **ficticio**, construido, atacado y defendido como
 trabajo integrador del curso *Ciberseguridad de Inteligencia Artificial* (Maestría en Ciencia de
-Datos, UNI).
+Datos, UNI). **Grupo X**, integrante único: Anthony Huaccachi.
 
 📄 **Página del proyecto:** https://anthonyhuaccachia.github.io/DataStewardAI/
 

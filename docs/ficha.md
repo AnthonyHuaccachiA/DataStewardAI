@@ -3,8 +3,8 @@
 | Campo | Contenido |
 |---|---|
 | Nombre | DataSteward |
-| Grupo | Por definir |
-| Integrantes | Por definir (4 integrantes) |
+| Grupo | Grupo X |
+| Integrantes | Anthony Huaccachi ([@AnthonyHuaccachiA](https://github.com/AnthonyHuaccachiA)), integrante único |
 | Tipo | Prototipo local (Streamlit en `localhost` o Colab). No se despliega en internet. |
 
 ## Para qué sirve y a quién

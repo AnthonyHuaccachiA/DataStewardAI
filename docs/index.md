@@ -4,6 +4,8 @@
 
 Trabajo integrador del curso *Ciberseguridad de Inteligencia Artificial* · Maestría en Ciencia de Datos · UNI.
 
+**Grupo X** · Anthony Huaccachi (integrante único)
+
 !!! warning "Datos 100% sintéticos"
     La empresa (Minka), sus clientes, empleados, transacciones y credenciales son inventados con
     Faker y una semilla fija. Correos en dominios `example.*`, tarjetas con prefijo de prueba `4000`,
