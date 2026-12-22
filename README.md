@@ -1,4 +1,4 @@
-# DataSteward · Ciberseguridad de IA
+# DataStewardAI · Ciberseguridad de IA
 
 Asistente de gobierno de datos para un Lakehouse **ficticio**, construido, atacado y defendido como
 trabajo integrador del curso *Ciberseguridad de Inteligencia Artificial* (Maestría en Ciencia de

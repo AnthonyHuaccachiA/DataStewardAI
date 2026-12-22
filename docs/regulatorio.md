@@ -1,6 +1,6 @@
 # Clasificación regulatoria
 
-DataSteward es un asistente **interno** que ayuda a encontrar, describir y consultar datos según
+DataStewardAI es un asistente **interno** que ayuda a encontrar, describir y consultar datos según
 el rol de quien pregunta. No decide sobre personas: no otorga crédito, no selecciona ni evalúa
 empleados, no da acceso a servicios. Esa es la base de las dos clasificaciones.
 
@@ -13,7 +13,7 @@ datos personales, la Ley N.º 29733 de Protección de Datos Personales.
 **Categorías del Reglamento (art. 22):** *uso indebido* (prohibido), *uso de riesgo alto*
 (permitido con condiciones y controles) y *riesgo aceptable* (el resto).
 
-**Clasificación de DataSteward: riesgo aceptable.**
+**Clasificación de DataStewardAI: riesgo aceptable.**
 
 - No encaja en ningún uso indebido del art. 23 (manipulación, vigilancia masiva, inferencia de
   datos sensibles a partir de biometría, etc.).
@@ -42,7 +42,7 @@ producto los tiene de todos modos: registro encadenado y un humano que lee cada 
 
 **Norma:** Reglamento (UE) 2024/1689 de Inteligencia Artificial (AI Act).
 
-**Clasificación de DataSteward: riesgo limitado (obligaciones de transparencia).**
+**Clasificación de DataStewardAI: riesgo limitado (obligaciones de transparencia).**
 
 - No es una práctica prohibida del art. 5.
 - No es de alto riesgo: no es componente de seguridad de un producto regulado (art. 6.1) ni está
@@ -67,7 +67,7 @@ producto los tiene de todos modos: registro encadenado y un humano que lee cada 
 | Supervisión y sanciones | La SGTD de la PCM recibe denuncias y las traslada a la autoridad competente | Autoridades nacionales de vigilancia y multas propias del Reglamento |
 | Plazos | Escalonados por sector, de 1 a 4 años desde setiembre de 2025 | Escalonados desde agosto de 2024; obligaciones de alto riesgo del anexo III desde agosto de 2026 (la Comisión propuso posponerlas; verificar estado) |
 
-**En la práctica:** la divergencia que más pesa para DataSteward es la cláusula general peruana.
+**En la práctica:** la divergencia que más pesa para DataStewardAI es la cláusula general peruana.
 Un uso que en Europa queda claramente fuera del anexo III podría considerarse de riesgo alto en
 Perú si la autoridad entiende que hay "alta dificultad de supervisión humana" sobre datos de
 personas. El registro de eventos y los controles medidos sirven como evidencia en ambos casos.

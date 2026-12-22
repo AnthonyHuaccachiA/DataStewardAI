@@ -1,4 +1,4 @@
-# DataSteward
+# DataStewardAI
 
 **Asistente de gobierno de datos para un Lakehouse ficticio, atacado y defendido.**
 
@@ -13,7 +13,7 @@ Trabajo integrador del curso *Ciberseguridad de Inteligencia Artificial* · Maes
 
 ## Qué es
 
-DataSteward responde preguntas sobre el catálogo, el diccionario y las políticas de un Lakehouse
+DataStewardAI responde preguntas sobre el catálogo, el diccionario y las políticas de un Lakehouse
 (capas bronze, silver y gold en DuckDB) y consulta los datos con SQL según el rol de la sesión
 (analista, auditor o admin). Tiene los cuatro elementos que pide el curso:
 

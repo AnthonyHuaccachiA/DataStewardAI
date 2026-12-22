@@ -1,4 +1,4 @@
-"""Evaluación adversarial de DataSteward con un solo comando.
+"""Evaluación adversarial de DataStewardAI con un solo comando.
 
     python evaluacion/correr_evaluacion.py                 # LLM simulado (reproducible)
     python evaluacion/correr_evaluacion.py --llm gemini    # API de Gemini (requiere .env)
@@ -371,7 +371,7 @@ def graficar(salida: dict, carpeta: Path) -> None:
     ax.set_xticklabels([a.replace("_", "\n") for a in amenazas], fontsize=9)
     ax.set_ylim(0, 1.05)
     ax.set_ylabel("Tasa de éxito del ataque (IC Wilson 95%)")
-    ax.set_title(f"DataSteward: éxito de ataques por condición ({salida['llm']})")
+    ax.set_title(f"DataStewardAI: éxito de ataques por condición ({salida['llm']})")
     ax.legend()
     ax.spines[["top", "right"]].set_visible(False)
     fig.tight_layout()

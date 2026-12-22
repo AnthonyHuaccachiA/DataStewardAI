@@ -2,7 +2,7 @@
 
 | Campo | Contenido |
 |---|---|
-| Nombre | DataSteward |
+| Nombre | DataStewardAI |
 | Grupo | Grupo X |
 | Integrantes | Anthony Huaccachi ([@AnthonyHuaccachiA](https://github.com/AnthonyHuaccachiA)), integrante único |
 | Tipo | Prototipo local (Streamlit en `localhost` o Colab). No se despliega en internet. |
@@ -10,7 +10,7 @@
 ## Para qué sirve y a quién
 
 Los equipos de datos de Minka, una empresa de retail **ficticia** con tarjeta de tienda y
-billetera, pierden tiempo buscando qué tabla usar, quién es su dueño y qué pueden ver. DataSteward
+billetera, pierden tiempo buscando qué tabla usar, quién es su dueño y qué pueden ver. DataStewardAI
 responde esas preguntas en lenguaje natural y, cuando hace falta, consulta el Lakehouse con SQL
 de solo lectura respetando el rol de quien pregunta y enmascarando datos personales.
 

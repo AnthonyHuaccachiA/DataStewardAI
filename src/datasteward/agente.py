@@ -1,4 +1,4 @@
-"""Asistente DataSteward: orquesta RAG + agente con herramientas + controles + registro."""
+"""Asistente DataStewardAI: orquesta RAG + agente con herramientas + controles + registro."""
 from __future__ import annotations
 
 import time

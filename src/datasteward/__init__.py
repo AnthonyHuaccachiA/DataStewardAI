@@ -1,1 +1,1 @@
-"""DataSteward: asistente de gobierno de datos para un Lakehouse ficticio."""
+"""DataStewardAI: asistente de gobierno de datos para un Lakehouse ficticio."""
