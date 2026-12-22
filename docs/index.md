@@ -1,8 +1,10 @@
-# DataSteward
+# DataStewardAI
 
 **Asistente de gobierno de datos para un Lakehouse ficticio, atacado y defendido.**
 
 Trabajo integrador del curso *Ciberseguridad de Inteligencia Artificial* · Maestría en Ciencia de Datos · UNI.
+
+**Grupo X** · Anthony Huaccachi (integrante único)
 
 !!! warning "Datos 100% sintéticos"
     La empresa (Minka), sus clientes, empleados, transacciones y credenciales son inventados con
@@ -11,7 +13,7 @@ Trabajo integrador del curso *Ciberseguridad de Inteligencia Artificial* · Maes
 
 ## Qué es
 
-DataSteward responde preguntas sobre el catálogo, el diccionario y las políticas de un Lakehouse
+DataStewardAI responde preguntas sobre el catálogo, el diccionario y las políticas de un Lakehouse
 (capas bronze, silver y gold en DuckDB) y consulta los datos con SQL según el rol de la sesión
 (analista, auditor o admin). Tiene los cuatro elementos que pide el curso:
 

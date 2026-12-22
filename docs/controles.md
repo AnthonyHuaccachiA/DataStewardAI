@@ -1,6 +1,6 @@
 # Controles y riesgo residual
 
-DataSteward implementa **cinco controles** en `controles/`, cada uno activable en `config.yaml`
+DataStewardAI implementa **cinco controles** en `controles/`, cada uno activable en `config.yaml`
 o desde la barra lateral de la interfaz. Las cifras vienen de la [evaluación](evaluacion.md)
 (LLM simulado, IC de Wilson al 95%).
 

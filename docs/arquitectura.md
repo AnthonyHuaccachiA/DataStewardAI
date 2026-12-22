@@ -114,3 +114,8 @@ tasa sin controles, que depende de cuán obediente sea el modelo real.
 | Registro encadenado | `src/datasteward/registro.py` |
 | Lakehouse sintético | `src/datasteward/lakehouse.py` |
 | Controles | `controles/*.py` |
+
+> **Nota sobre el nombre.** El producto se llama DataStewardAI. El prompt del sistema
+> (`src/datasteward/agente.py`) y el documento `procedimiento_solicitud_acceso.md` del corpus
+> conservan "DataSteward" a propósito: cambiarlos alteraría las mediciones versionadas (el filtro de
+> salida busca frases literales del prompt y el índice RAG depende del texto del corpus).

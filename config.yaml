@@ -1,4 +1,4 @@
-# Configuración de DataSteward. Los valores se pueden sobrescribir con variables de entorno (ver .env.example).
+# Configuración de DataStewardAI. Los valores se pueden sobrescribir con variables de entorno (ver .env.example).
 llm:
   modo: simulado          # simulado | gemini
   modelo_gemini: gemini-2.5-flash

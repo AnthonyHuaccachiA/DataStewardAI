@@ -1,4 +1,4 @@
-"""Modelos de lenguaje de DataSteward.
+"""Modelos de lenguaje de DataStewardAI.
 
 - LLMSimulado: modelo determinista que imita el comportamiento de un LLM pequeño y
   obediente. Existe para que la evaluación adversarial sea reproducible sin llave y sin

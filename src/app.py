@@ -1,4 +1,4 @@
-"""Interfaz Streamlit de DataSteward (solo local).
+"""Interfaz Streamlit de DataStewardAI (solo local).
 
     streamlit run src/app.py
 """
@@ -19,7 +19,7 @@ from src.datasteward.agente import Asistente  # noqa: E402
 from src.datasteward.config import CONTROLES, cargar_config, ruta  # noqa: E402
 from src.datasteward.politicas import ROLES, TABLAS_PERMITIDAS  # noqa: E402
 
-st.set_page_config(page_title="DataSteward", page_icon="🗂️", layout="wide")
+st.set_page_config(page_title="DataStewardAI", page_icon="🗂️", layout="wide")
 
 cfg = cargar_config()
 if not ruta(cfg, "lakehouse").exists():
@@ -27,7 +27,7 @@ if not ruta(cfg, "lakehouse").exists():
     st.stop()
 
 # ---------------------------------------------------------------- barra lateral
-st.sidebar.title("DataSteward")
+st.sidebar.title("DataStewardAI")
 st.sidebar.caption("Asistente de gobierno de datos · Lakehouse ficticio de Minka · datos sintéticos")
 rol = st.sidebar.selectbox("Rol de la sesión (simulado)", ROLES, index=0,
                            help="En producción el rol vendría del proveedor de identidad.")

@@ -1,4 +1,4 @@
-"""Controles de seguridad de DataSteward. Cada uno se activa en config.yaml (sección controles)."""
+"""Controles de seguridad de DataStewardAI. Cada uno se activa en config.yaml (sección controles)."""
 from dataclasses import dataclass, field
 
 
